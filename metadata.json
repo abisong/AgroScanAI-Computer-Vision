@@ -1,0 +1,8 @@
+{
+  "name": "AgroScan AI",
+  "description": "A high-performance plant disease detection and crop health management dashboard. Uses advanced vision AI to diagnose plant issues and provides a comprehensive developer blueprint for YOLOv8-based deployment.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
